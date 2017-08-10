@@ -1,4 +1,4 @@
-his is the repository for the course dashboards project
+This is the repository for the course dashboards project
 
 
 # Prerequisites
@@ -12,23 +12,29 @@ his is the repository for the course dashboards project
 If you don't have it already, install virtualenv:
 
 ```
-$ pip install virtualenv
+pip install virtualenv
 ```
 if you don't have pip, you may be able to:
 
 ```
-$ easy_install virtualenv
+easy_install virtualenv
 ```
  
 
 Checkout the master of the course-dashboards project:
 ```
-$ git clone git@github.com:uw-it-aca/course-dashboards.git OR https://github.com/uw-it-aca/course-dashboards.git
+git clone https://github.com/uw-it-aca/course-dashboards.git
+```
+
+OR
+
+```
+git clone  git@github.com:uw-it-aca/course-dashboards.git 
 ```
 
 Turn course-dashboards into a virtualenv:
 ```
-$ virtualenv course-dashboards  
+virtualenv course-dashboards  
 ```
 
 Activate your virtualenv:
@@ -52,7 +58,7 @@ If you receive errors with the above, ensure you have lib32z1-dev, libxslt1-dev,
 
 Create a django project in the course-dashboards dir:
 ```
-$ django-admin.py startproject project .
+django-admin.py startproject project .
 ```
 That '.' at the end is important!
 
