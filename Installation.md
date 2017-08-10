@@ -191,7 +191,7 @@ You should now be able to run your development server:
 ```
 $ python manage.py runserver 0.0.0.0:<your port>
 ```
-Run as a mock user e.g., javerage:
+Run as a mock user e.g., javerage (as of 8/10 only works with billsea): 
 ```
 $ REMOTE_USER=<netid> ./manage.py runserver 0.0.0.0:<your port>
 ```
