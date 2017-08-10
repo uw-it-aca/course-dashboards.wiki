@@ -50,8 +50,7 @@ git checkout develop
 
 Install required Python packages with pip:
 ```
-$ pip install -r requirements.txt
-$ pip install uw-restclients
+pip install -r requirements.txt
 ```
 
 If you receive errors with the above, ensure you have lib32z1-dev, libxslt1-dev, libxml2-dev, and python-dev installed. 
@@ -65,7 +64,14 @@ That '.' at the end is important!
 Modify at least the following settings in project/settings.py:
 ```
     INSTALLED_APPS
-    (add: 'compressor', 'templatetag_handlebars', 'coursedashboards.apps.CourseDashboardsConfig', 'restclients', 'userservice')
+        'compressor',
+        'rc_django',
+        'django_mobileesp',
+        'templatetag_handlebars',
+        'coursedashboards.apps.CourseDashboardsConfig'
+        'userservice',
+        'uw_sws',
+        'uw_pws',
 ```
 
 
