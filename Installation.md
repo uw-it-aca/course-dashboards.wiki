@@ -68,7 +68,7 @@ Modify at least the following settings in project/settings.py:
         'rc_django',
         'django_mobileesp',
         'templatetag_handlebars',
-        'coursedashboards.apps.CourseDashboardsConfig'
+        'coursedashboards.apps.CourseDashboardsConfig',
         'userservice',
         'uw_sws',
         'uw_pws',
