@@ -149,7 +149,7 @@ COMPRESS_PRECOMPILERS = (
     ('text/x-sass', 'pyscss {infile} > {outfile}'),
     ('text/x-scss', 'pyscss {infile} > {outfile}'),
 )
-COMPRESS_ENABLED = True
+COMPRESS_ENABLED = False
 COMPRESS_OFFLINE = False
 COMPRESS_OUTPUT_DIR = ''
 COMPRESS_CSS_FILTERS = [
