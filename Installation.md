@@ -87,7 +87,7 @@ Modify at least the following settings in project/settings.py:
         'django_mobileesp.middleware.UserAgentDetectionMiddleware',
         'django.contrib.auth.middleware.RemoteUserMiddleware',
         'userservice.user.UserServiceMiddleware',
-        'restclients.middleware.EnableServiceDegradationMiddleware'
+        'rc_django.middleware.EnableServiceDegradationMiddleware'
 ```
     Below that add:
 ```
