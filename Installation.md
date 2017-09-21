@@ -64,6 +64,7 @@ That '.' at the end is important!
 Modify at least the following settings in project/settings.py:
 ```
     INSTALLED_APPS
+        'supporttools',
         'compressor',
         'rc_django',
         'django_mobileesp',
@@ -106,6 +107,8 @@ Modify at least the following settings in project/settings.py:
                     'django.contrib.auth.context_processors.auth',
                     'django.contrib.messages.context_processors.messages',
                     'coursedashboards.context_processors.is_desktop',
+                    'supporttools.context_processors.supportools_globals',
+                    'supporttools.context_processors.has_less_compiled',
                 ],
             },
         },
@@ -178,6 +181,7 @@ urlpatterns = [
     # url(r'^$', 'project.views.home', name='home'),
     # url(r'^blog/', include('blog.urls')),
 
+    url(r'^support', include('userservice.urls')),
     url(r'^admin/', include(admin.site.urls)),
     url(r'^', include('coursedashboards.urls')),
 ]
@@ -187,11 +191,16 @@ urlpatterns = [
 $ python manage.py migrate
 ```
 
+Before starting your server, seed the database with:
+```
+$ python ./manage.py load_data_for_term --previous 4
+```
+
 You should now be able to run your development server:
 ```
 $ python manage.py runserver 0.0.0.0:<your port>
 ```
-Run as a mock user e.g., javerage (as of 8/10 only works with billsea): 
+Run as a mock user e.g., javerage (as of 8/10 only works with bill): 
 ```
 $ REMOTE_USER=<netid> ./manage.py runserver 0.0.0.0:<your port>
 ```
