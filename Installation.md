@@ -76,7 +76,7 @@ Modify at least the following settings in project/settings.py:
 ```
 
 
-    You need to use MIDDLEWARE_CLASSES instead of MIDDLEWARE.  Add these:
+You need to use MIDDLEWARE_CLASSES instead of MIDDLEWARE.  Add these:
 ```
         'django.contrib.sessions.middleware.SessionMiddleware',
         'django.middleware.common.CommonMiddleware',
@@ -90,7 +90,7 @@ Modify at least the following settings in project/settings.py:
         'userservice.user.UserServiceMiddleware',
         'rc_django.middleware.EnableServiceDegradationMiddleware'
 ```
-    Below that add:
+Below that add:
 ```
      AUTHENTICATION_BACKENDS = [
         'django.contrib.auth.backends.RemoteUserBackend'
@@ -114,7 +114,7 @@ Modify at least the following settings in project/settings.py:
         },
     ]
 ```
-    Add: 
+Add: 
 ```
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/1.8/howto/static-files/
