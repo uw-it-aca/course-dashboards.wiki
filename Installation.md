@@ -188,19 +188,19 @@ urlpatterns = [
 ```
 
 ```
-$ python manage.py migrate
+python manage.py migrate
 ```
 
 Before starting your server, seed the database with:
 ```
-$ python ./manage.py load_data_for_term --previous 4
+python ./manage.py load_data_for_term --previous 4
 ```
 
 You should now be able to run your development server:
 ```
-$ python manage.py runserver 0.0.0.0:<your port>
+python manage.py runserver 0.0.0.0:<your port>
 ```
 Run as a mock user e.g., javerage (as of 8/10 only works with bill): 
 ```
-$ REMOTE_USER=<netid> ./manage.py runserver 0.0.0.0:<your port>
+REMOTE_USER=<netid> ./manage.py runserver 0.0.0.0:<your port>
 ```
