@@ -62,8 +62,10 @@ django-admin.py startproject project .
 That '.' at the end is important!
 
 Modify at least the following settings in project/settings.py:
+
+Add the following to your INSTALLED_APPS:
+
 ```
-    INSTALLED_APPS
         'supporttools',
         'compressor',
         'rc_django',
@@ -74,7 +76,6 @@ Modify at least the following settings in project/settings.py:
         'uw_sws',
         'uw_pws',
 ```
-
 
 You need to use MIDDLEWARE_CLASSES instead of MIDDLEWARE.  Add these:
 ```
