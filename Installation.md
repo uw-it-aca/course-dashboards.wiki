@@ -43,6 +43,11 @@ cd course-dashboards
 source bin/activate
 ```
 
+If you're on AXD3, upgrade your setuptools:
+```
+pip install setuptools --upgrade
+```
+
 Checkout develop:
 ```
 git checkout develop
